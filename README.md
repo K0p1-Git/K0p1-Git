@@ -5,6 +5,7 @@ Information Security Computing Graduate [@NUSingapore](https://www.comp.nus.edu.
 
 🏴 InfoSec and AI Enthusiast | Vulnerability Research <br>
 💬 Contact me on [Linkedin](https://www.linkedin.com/in/jasonkkf/) <br>
+📝 I write [here!](https://k0p1.com) <br>
 
 [![Donate Via Paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.me/Jasonkkf)
 
